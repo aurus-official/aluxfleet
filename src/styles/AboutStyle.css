@@ -1,0 +1,116 @@
+.about-container {
+    background-image: url("../assets/about-section-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}
+
+.about-details-container {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0;
+    display: flex;
+    margin: 0 10em 0 10em;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100vh;
+}
+
+.about-subheader-1 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    color: var(--primary-text-color);
+    letter-spacing: 24%;
+    font-size: 1.25rem;
+    margin-bottom: 0.8em;
+    position: relative;
+    width: fit-content;
+}
+
+.about-subheader-1::before {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 20em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    right: calc(100% + 1.2em);
+    transform: translateY(-50%);
+    flex: 0;
+    display: inline-block;
+    transform: rotate(-180deg);
+}
+
+.about-subheader-2 {
+    font-family: "Inter";
+    font-weight: 300;
+    color: var(--primary-text-color);
+    font-size: 1.5rem;
+    line-height: 130%;
+    margin-top: 3.5em;
+    text-align: right;
+}
+
+.about-subheader-3 {
+    font-family: "Inter";
+    font-weight: 300;
+    color: var(--primary-text-color);
+    font-size: 1.5rem;
+    line-height: 130%;
+    margin-top: 0.8em;
+    text-align: right;
+}
+
+.about-details-container > .about-highlight {
+    font-style: italic;
+    font-size: 8.5rem;
+    background: radial-gradient(
+        133.75% 154.17% at 22.14% 14.02%,
+        #ffdf8c 0%,
+        #ffb818 42.8%,
+        #df9300 100%
+    );
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subheader-1 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    color: var(--primary-text-color);
+    letter-spacing: 24%;
+    font-size: 1.25rem;
+    margin-bottom: 0.8em;
+    position: relative;
+    display: inline-block;
+}
+
+.hero-subheader-1::before {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 18em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 77%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    right: -5em;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.about-details-container > h1 {
+    font-family: "Libre Bodoni", sans-serif;
+    color: var(--primary-text-color);
+    font-size: 6rem;
+    line-height: 92%;
+    font-weight: 400;
+}
