@@ -1,0 +1,399 @@
+.showcase-container {
+    background-image: url("../assets/showcase-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    height: 100vh;
+}
+
+.showcase-details-container {
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    margin: 0 10em 0 10em;
+    align-items: center;
+}
+
+.showcase-subheader-1 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    color: var(--primary-text-color);
+    letter-spacing: 24%;
+    font-size: 1.25rem;
+    margin-bottom: 0.8em;
+    position: relative;
+    width: fit-content;
+}
+
+.showcase-subheader-1::before {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 20em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    right: calc(100% + 1.2em);
+    transform: translateY(-50%);
+    flex: 0;
+    display: inline-block;
+    transform: rotate(-180deg);
+}
+
+.showcase-subheader-2 {
+    font-family: "Inter";
+    font-weight: 300;
+    color: var(--primary-text-color);
+    font-size: 1.5rem;
+    line-height: 130%;
+    margin-top: 0.8em;
+    text-align: center;
+    margin-bottom: 5em;
+}
+
+.showcase-details-container > .showcase-highlight {
+    font-style: italic;
+    font-size: 5rem;
+    background: radial-gradient(
+        133.75% 154.17% at 22.14% 14.02%,
+        #ffdf8c 0%,
+        #ffb818 42.8%,
+        #df9300 100%
+    );
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.showcase-subheader-1 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    color: var(--primary-text-color);
+    letter-spacing: 24%;
+    font-size: 1.25rem;
+    margin-bottom: 0.8em;
+    position: relative;
+    display: inline-block;
+    margin-top: 4.4em;
+}
+
+.showcase-subheader-1::before {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 20em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    right: calc(100% + 1.2em);
+    transform: translateY(-50%);
+    flex: 0;
+    display: inline-block;
+    transform: rotate(-180deg);
+}
+
+.showcase-subheader-1::after {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 20em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    left: calc(100% + 1.2em);
+    flex: 0;
+    display: inline-block;
+}
+
+.showcase-details-container > h1 {
+    font-family: "Playfair Display", sans-serif;
+    color: var(--primary-text-color);
+    font-size: 5rem;
+    line-height: 92%;
+    font-weight: 400;
+}
+
+.cars-container {
+    display: flex;
+    flex-direction: row;
+    column-gap: 0;
+    position: absolute;
+    bottom: 27.5%;
+    left: 50%;
+    transform: translate(-50%);
+    align-items: flex-end;
+}
+
+.cars-container > div {
+    width: calc((100vw - 12em) / 3);
+    height: 100%;
+    position: relative;
+}
+
+.cars-container > div > * {
+    width: 100%;
+}
+
+.rolls-royce {
+    position: relative;
+    z-index: 1;
+}
+
+.maserati {
+    position: relative;
+    z-index: 3;
+}
+
+.ferrari {
+    position: relative;
+    z-index: 5;
+}
+
+.rolls-royce-container {
+    transform: scale(0.8);
+    transform-origin: left;
+    transition: all 0.75s ease-in-out;
+}
+
+.ferrari-container {
+    transform: scale(0.8);
+    transform-origin: right;
+    transition: all 0.75s ease-in-out;
+}
+
+.maserati-container {
+    transform: scale(1.2);
+    transition: all 0.75s ease-in-out;
+}
+
+.maserati-container::before {
+    content: "";
+    position: absolute;
+    background: url("../assets/maserati-disabled.png") center / 100% 100%
+        no-repeat;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 5;
+    transition: all 0.5s ease-in-out;
+    opacity: 0;
+}
+
+.maserati-container-small-left {
+    transform: translateX(8em) scale(0.8);
+    opacity: 1;
+}
+
+.maserati-container-small-right {
+    transform: translateX(-8em) scale(0.8);
+    opacity: 1;
+}
+
+.maserati-container-small::before {
+    content: "";
+    position: absolute;
+    background: url("../assets/maserati-disabled.png") center / 100% 100%
+        no-repeat;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 5;
+    opacity: 1;
+}
+
+.rolls-royce-container::before {
+    content: "";
+    position: absolute;
+    background: url("../assets/rolls-royce-disabled.png") center / 100% 100%
+        no-repeat;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 2;
+    transition: all 0.5s ease-in-out;
+}
+
+.rolls-royce-container:hover::before {
+    opacity: 0;
+}
+
+.rolls-royce-container:hover {
+    transform: scale(1.1);
+}
+
+.ferrari-container::before {
+    content: "";
+    position: absolute;
+    background: url("../assets/ferrari-disabled.png") center / 100% 100%
+        no-repeat;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 6;
+    opacity: 1;
+    transition: all 0.5s ease-in-out;
+}
+
+.ferrari-container:hover::before {
+    opacity: 0;
+}
+
+.ferrari-container:hover {
+    transform: scale(1.1);
+}
+
+.title-1 {
+    color: var(--disabled-color);
+    transition: all 0.5s ease-in-out;
+    font-size: 1.75rem;
+}
+
+.rolls-royce-container:hover .title-1 {
+    background: radial-gradient(
+        133.75% 154.17% at 22.14% 14.02%,
+        #ffdf8c 0%,
+        #ffb818 42.8%,
+        #df9300 100%
+    );
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.title-2 {
+    background: radial-gradient(
+        133.75% 154.17% at 22.14% 14.02%,
+        #ffdf8c 0%,
+        #ffb818 42.8%,
+        #df9300 100%
+    );
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: all 0.75s ease-in-out;
+    font-size: 2rem;
+}
+
+.title-3 {
+    color: var(--disabled-color);
+    transition: all 0.75s ease-in-out;
+    font-size: 1.75rem;
+}
+
+.ferrari-container:hover .title-3 {
+    background: radial-gradient(
+        133.75% 154.17% at 22.14% 14.02%,
+        #ffdf8c 0%,
+        #ffb818 42.8%,
+        #df9300 100%
+    );
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.maserati-container-small .title-2 {
+    background: none;
+    -webkit-text-fill-color: var(--disabled-color);
+}
+
+.cars-container > div > div > h2 {
+    font-weight: 300;
+    font-family: "Playfair Display", sans-serif;
+}
+
+.cars-container > div > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0.5em;
+    position: absolute;
+}
+
+.cars-container > div > div > .small-text {
+    font-family: "Manrope", sans-serif;
+    font-weight: 200;
+    color: var(--primary-text-color);
+    letter-spacing: 24%;
+    font-size: 0.8rem;
+    width: fit-content;
+    margin-top: 0.05em;
+    position: relative;
+}
+
+.small-text::before {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 8em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    right: calc(100% + 1.2em);
+    transform: translateY(-50%);
+    flex: 0;
+    display: inline-block;
+    transform: rotate(-180deg);
+}
+
+.small-text::after {
+    content: "";
+    position: absolute;
+    height: 0.125em;
+    width: 8em;
+    background: linear-gradient(
+        90deg,
+        rgba(223, 147, 0, 1) 0%,
+        rgba(255, 184, 24, 0) 80%,
+        rgba(255, 223, 140, 0) 100%
+    );
+    top: 50%;
+    left: calc(100% + 1.2em);
+    flex: 0;
+    display: inline-block;
+}
+
+.description {
+    font-family: "Inter", sans-serif;
+    color: var(--primary-text-color);
+    text-align: center;
+    font-weight: 300;
+    font-size: 1.15rem;
+    margin-top: 1.2em;
+}
+
+.d-1,
+.d-3 {
+    color: var(--disabled-color);
+    transition: all 0.5s ease-in-out;
+}
+
+.rolls-royce-container:hover .d-1,
+.ferrari-container:hover .d-3 {
+    color: var(--primary-text-color);
+}
+
+.d-2 {
+    transition: all 0.75s ease-in-out;
+}
+
+.maserati-container-small .d-2 {
+    color: var(--disabled-color);
+}

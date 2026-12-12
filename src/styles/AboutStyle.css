@@ -53,7 +53,7 @@
     color: var(--primary-text-color);
     font-size: 1.5rem;
     line-height: 130%;
-    margin-top: 3.5em;
+    margin-top: 4em;
     text-align: right;
 }
 
@@ -108,7 +108,7 @@
 }
 
 .about-details-container > h1 {
-    font-family: "Libre Bodoni", sans-serif;
+    font-family: "Playfair Display", sans-serif;
     color: var(--primary-text-color);
     font-size: 6rem;
     line-height: 92%;

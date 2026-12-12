@@ -1,0 +1,8 @@
+.whyus-container {
+    background-image: url("../assets/whyus-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    height: 100vh;
+}
