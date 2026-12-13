@@ -338,3 +338,9 @@
     outline: 0.125em solid #ffe39b;
     outline-offset: 0.25em;
 }
+
+@media (min-width: 1200px) and (max-width: 1360px) and (min-height: 900px) and (max-height: 1000px) {
+    .hero-container {
+        height: clamp(56rem, 70vw, 63rem);
+    }
+}

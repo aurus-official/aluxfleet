@@ -4,6 +4,7 @@ import About from "./sections/About";
 import Showcase from './sections/Showcase';
 import WhyUs from './sections/WhyUs';
 import Service from './sections/Service';
+import Contact from './sections/Contact';
 
 function App() {
     return (
@@ -12,6 +13,8 @@ function App() {
             <About />
             <Showcase />
             <Service />
+            <WhyUs />
+            <Contact />
         </>
     )
 }

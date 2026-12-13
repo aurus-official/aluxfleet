@@ -48,3 +48,7 @@
     --disabled-color: #555555;
     --field-placeholder-color: #86837c;
 }
+
+body.no-scroll {
+    overflow: hidden;
+}

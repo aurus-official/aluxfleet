@@ -1,0 +1,48 @@
+.dialog[open] {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 40vw;
+    height: 50vh;
+    border: none;
+    background-image: url("../assets/status-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+dialog::backdrop {
+    background: var(--primary-bg-color);
+    opacity: 0.5;
+}
+
+.dialog-details-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    row-gap: 8em;
+}
+
+.dialog > div > p {
+    font-family: "Playfair Display", sans-serif;
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 0 2em;
+    color: var(--primary-text-color);
+}
+
+.close-button {
+    font-family: "Inter", sans-serif;
+    width: 28%;
+    border-radius: 0;
+    border: var(--primary-text-color) solid 1px;
+    padding: 1em 0;
+    font-size: 0.9rem;
+    color: var(--primary-text-color);
+    font-weight: 600;
+    letter-spacing: 10%;
+    background: transparent;
+}

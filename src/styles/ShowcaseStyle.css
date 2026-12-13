@@ -397,3 +397,15 @@
 .maserati-container-small .d-2 {
     color: var(--disabled-color);
 }
+
+@media (min-aspect-ratio: 159/100) and (max-aspect-ratio: 161/100) {
+    .showcase-container {
+        height: clamp(50rem, 70vw, 68rem);
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1360px) and (min-height: 900px) and (max-height: 1000px) {
+    .showcase-container {
+        height: clamp(56rem, 70vw, 63rem);
+    }
+}
